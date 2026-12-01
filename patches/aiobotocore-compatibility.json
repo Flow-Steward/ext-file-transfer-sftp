@@ -5,7 +5,7 @@
     "replacements": [
       [
         "__version__ = '3.10.0'",
-        "__version__ = '3.10.0+flowsteward.9'"
+        "__version__ = '3.10.0+flowsteward.10'"
       ]
     ]
   },
@@ -13,6 +13,10 @@
     "path": "aiobotocore/signers.py",
     "sha256": "40b3e95c9293875337ca21d73256fc0c5d7d76fe20aa2737b544c245103a7022",
     "replacements": [
+      [
+        "            context=context,\n        )\n\n        if response is not None:\n",
+        "            context=context,\n            operation_name=operation_name,\n        )\n\n        if response is not None:\n"
+      ],
       [
         "    if conditions is None:\n        conditions = []\n\n    context = {",
         "    if conditions is None:\n        conditions = []\n    else:\n        conditions = conditions.copy()\n\n    context = {"
@@ -25,11 +29,11 @@
     "replacements": [
       [
         "Version: 3.10.0\n",
-        "Version: 3.10.0+flowsteward.9\n"
+        "Version: 3.10.0+flowsteward.10\n"
       ],
       [
         "Requires-Dist: botocore<1.43.118,>=1.43.115",
-        "Requires-Dist: botocore==1.44.13+flowsteward.1"
+        "Requires-Dist: botocore==1.44.15+flowsteward.1"
       ],
       [
         "Requires-Dist: python-dateutil<3.0.0,>=2.1",
