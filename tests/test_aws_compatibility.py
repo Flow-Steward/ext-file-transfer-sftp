@@ -6,6 +6,7 @@ import asyncio
 import base64
 import json
 from datetime import UTC, datetime
+from urllib.parse import parse_qs, urlsplit
 
 import pytest
 from aiobotocore.config import AioConfig
@@ -49,6 +50,25 @@ def test_async_presigned_posts_do_not_mutate_or_reuse_caller_conditions():
     assert {"key": "first.txt"} not in second_policy["conditions"]
     assert {"key": "second.txt"} in second_policy["conditions"]
     assert first["fields"]["x-amz-security-token"] == "explicit-token"
+
+
+def test_async_get_part_presigning_uses_signature_v4():
+    async def run():
+        async with _isolated_session().create_client(
+            "s3",
+            region_name="us-east-1",
+            endpoint_url="https://s3.test",
+            aws_access_key_id="EXPLICIT",
+            aws_secret_access_key="explicit-secret",
+            config=AioConfig(proxies={}),
+        ) as client:
+            return await client.generate_presigned_url(
+                "get_part",
+                Params={"Bucket": "data", "Key": "file.txt", "UploadId": "upload", "PartNumber": 1},
+            )
+
+    query = parse_qs(urlsplit(asyncio.run(run())).query)
+    assert query.get("X-Amz-Algorithm") == ["AWS4-HMAC-SHA256"]
 
 
 @pytest.mark.parametrize(
