@@ -5,10 +5,10 @@ Flow Steward compatibility forks below. Their exact upstream hashes, patches and
 wheel hashes are recorded in dependency-sources.json. See docs/aws-compatibility.md.
 Each package's own license files are in licenses/<name>-<version>/.
 
-aiobotocore 3.10.0+flowsteward.10 (based on official 3.10.0)
+aiobotocore 3.10.0+flowsteward.11 (based on official 3.10.0)
   License: Apache-2.0
   Source: https://github.com/aio-libs/aiobotocore
-  Files: aiobotocore-3.10.0+flowsteward.10/LICENSE
+  Files: aiobotocore-3.10.0+flowsteward.11/LICENSE
 
 aiohappyeyeballs 2.7.1
   License: PSF-2.0
@@ -33,25 +33,25 @@ attrs 26.1.0
   License: MIT
   Files: attrs-26.1.0/LICENSE
 
-bcrypt 5.0.0
+bcrypt 5.1.0
   License: Apache-2.0
   Source: https://github.com/pyca/bcrypt/
-  Files: bcrypt-5.0.0/LICENSE
+  Files: bcrypt-5.1.0/LICENSE
 
-botocore 1.44.15+flowsteward.1 (based on official 1.44.15)
+botocore 1.44.17+flowsteward.1 (based on official 1.44.17)
   License: Apache-2.0
   Source: https://github.com/boto/botocore
-  Files: botocore-1.44.15+flowsteward.1/LICENSE.txt, botocore-1.44.15+flowsteward.1/NOTICE
+  Files: botocore-1.44.17+flowsteward.1/LICENSE.txt, botocore-1.44.17+flowsteward.1/NOTICE
 
 cffi 2.1.1
   License: MIT-0
   Source: https://github.com/python-cffi/cffi
   Files: cffi-2.1.1/LICENSE
 
-cryptography 50.0.2
+cryptography 51.0.0
   License: Apache-2.0 OR BSD-3-Clause
   Source: https://github.com/pyca/cryptography
-  Files: cryptography-50.0.2/LICENSE, cryptography-50.0.2/LICENSE.APACHE, cryptography-50.0.2/LICENSE.BSD
+  Files: cryptography-51.0.0/LICENSE, cryptography-51.0.0/LICENSE.APACHE, cryptography-51.0.0/LICENSE.BSD
 
 frozenlist 1.8.0
   License: Apache-2.0

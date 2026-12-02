@@ -4,7 +4,7 @@ lifecycle:
   data_migrations: []
 extension_id: flowsteward.file-transfer
 kind: tool_provider
-version: 0.3.15
+version: 0.3.16
 display_name: File Transfer
 description: |-
   File Transfer connects Flow Steward workflows to FTP, explicit FTPS, SFTP, S3-compatible object storage and Dropbox. List files in a directory, download a selected file for the next workflow step, or upload a file produced earlier in the run. Select downloads by exact name or filename pattern, with options to choose by filename or modification time. Transfer results include file size and checksum information.
@@ -187,9 +187,9 @@ callbacks:
 action_manifest: ui/actions/actions.yaml
 python_requirements:
 - name: aiobotocore
-  version: "3.10.0+flowsteward.10"
+  version: "3.10.0+flowsteward.11"
   hashes:
-  - sha256:3bc949b55c0e683210034a6c9962f16e2e1e69fc6b319154fe851a0d8329e948
+  - sha256:a9e142f6ffc8397c18ab229c0532f94a2fd415af4ee91efd7501f0699f787143
 - name: aiohappyeyeballs
   version: 2.7.1
   hashes:
@@ -212,24 +212,24 @@ python_requirements:
   hashes:
   - sha256:c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309
 - name: bcrypt
-  version: 5.0.0
+  version: 5.1.0
   hashes:
-  - sha256:7aeef54b60ceddb6f30ee3db090351ecf0d40ec6e2abf41430997407a46d2254
-  - sha256:ddb4e1500f6efdd402218ffe34d040a1196c072e07929b9820f363a1fd1f4191
+  - sha256:ca3a9bbafb9481e6366c4e02f4614dfc9e2fc8fd05182c8f1c18fa0b7b54794a
+  - sha256:43958e9c22d2a89d100aa9c9554e78976cea1e80fe6f08a6d14553523242e6d0
 - name: botocore
-  version: "1.44.15+flowsteward.1"
+  version: "1.44.17+flowsteward.1"
   hashes:
-  - sha256:55f9b275a3f4d8a2b82b42c92322041ed479ba34bdfa569054feadf0f2540338
+  - sha256:7d53f3b8208669cf025474cfc1d7228ddcedb5774c1e0149c117046fa4500c3a
 - name: cffi
   version: 2.1.1
   hashes:
   - sha256:68e62fe11f30d5ca8289242866f0a5291402d8529ca2178ab8afc5c9694ae890
   - sha256:c1453022f490d2459a11819d83ad1d586e9ff65a12ac3e705ffebd46d3685dcf
 - name: cryptography
-  version: 50.0.2
+  version: 51.0.0
   hashes:
-  - sha256:630ebfea3bf689d075f82316324ff7433dc447fe6bc1bfc76524b74b4a9567d2
-  - sha256:79def8d059362e7831389ed3be0ecdf58a89386e1271e35dd9f5af84e81bffd0
+  - sha256:d377381691102a232e35e8f9a2e43db430e059c62a4b39c747826e630ad694c4
+  - sha256:007677e0c867b98b5c94e1e907a8414deb35df684af772cffde4b02b78e898ee
 - name: frozenlist
   version: 1.8.0
   hashes:
