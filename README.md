@@ -1,7 +1,7 @@
 # File Transfer Extension
 
-Current release: **0.3.15**. Bundles botocore `1.44.15+flowsteward.1` and
-aiobotocore `3.10.0+flowsteward.10`; see [release notes](docs/releases/0.3.15.md) and
+Current release: **0.3.16**. Bundles botocore `1.44.17+flowsteward.1` and
+aiobotocore `3.10.0+flowsteward.11`; see [release notes](docs/releases/0.3.16.md) and
 [AWS compatibility and provenance](docs/aws-compatibility.md).
 
 File Transfer connects Flow Steward workflows to FTP, explicit FTPS, SFTP, S3-compatible object storage and Dropbox. List files in a directory, download a selected file for the next workflow step, or upload a file produced earlier in the run. Select downloads by exact name or filename pattern, with options to choose by filename or modification time. Transfer results include file size and checksum information.
@@ -168,12 +168,11 @@ global switch is only for local development and protocol fixtures.
 
 ## Distribution
 
-The extension ships as one portable Python ZIP with every dependency as a
-pinned wheel for CPython 3.12 on Linux x86_64 and aarch64; `extension.yaml`
-lists each wheel's SHA-256. Nothing is downloaded, resolved or built at install
-or run time. `requirements.in` holds the direct requirements; the SFTP closure
-stays at the 0.1.7 versions except `cryptography`, raised to 50.0.2 for a known
-vulnerability. `THIRD_PARTY_NOTICES` and `licenses/` cover every bundled wheel.
+The extension ships a ZIP for each supported architecture, Linux AMD64 and
+ARM64. Each archive contains the pinned CPython 3.12 wheels, with SHA-256 hashes
+listed in `extension.yaml`. The runtime installs the bundled dependencies
+offline. `requirements.in` lists the direct pins, and `THIRD_PARTY_NOTICES`
+and `licenses/` contain the bundled dependency notices and license texts.
 
 ## Independent Release Gate
 

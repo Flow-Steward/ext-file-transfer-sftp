@@ -1,11 +1,11 @@
 # SFTP: compatible pinned Paramiko runtime closure.
 paramiko==5.1.0
-bcrypt==5.0.0
-cryptography==50.0.2
+bcrypt==5.1.0
+cryptography==51.0.0
 invoke==3.0.3
 pynacl==1.6.2
 # S3-compatible: the aiobotocore client only (no s3fs/fsspec layer).
-aiobotocore==3.10.0+flowsteward.10
+aiobotocore==3.10.0+flowsteward.11
 # Exact tested local compatibility graph; provenance: dependency-sources.json.
-botocore==1.44.15+flowsteward.1
+botocore==1.44.17+flowsteward.1
 aiohttp==3.14.5
