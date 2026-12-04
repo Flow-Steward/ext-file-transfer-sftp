@@ -1,7 +1,7 @@
 # File Transfer Extension
 
-Current release: **0.3.16**. Bundles botocore `1.44.17+flowsteward.1` and
-aiobotocore `3.10.0+flowsteward.11`; see [release notes](docs/releases/0.3.16.md) and
+Current release: **0.3.17**. Bundles botocore `1.44.18+flowsteward.1` and
+aiobotocore `3.10.0+flowsteward.12`; see [release notes](docs/releases/0.3.17.md) and
 [AWS compatibility and provenance](docs/aws-compatibility.md).
 
 File Transfer connects Flow Steward workflows to FTP, explicit FTPS, SFTP, S3-compatible object storage and Dropbox. List files in a directory, download a selected file for the next workflow step, or upload a file produced earlier in the run. Select downloads by exact name or filename pattern, with options to choose by filename or modification time. Transfer results include file size and checksum information.

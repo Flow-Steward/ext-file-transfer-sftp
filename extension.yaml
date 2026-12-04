@@ -4,7 +4,7 @@ lifecycle:
   data_migrations: []
 extension_id: flowsteward.file-transfer
 kind: tool_provider
-version: 0.3.16
+version: 0.3.17
 display_name: File Transfer
 description: |-
   File Transfer connects Flow Steward workflows to FTP, explicit FTPS, SFTP, S3-compatible object storage and Dropbox. List files in a directory, download a selected file for the next workflow step, or upload a file produced earlier in the run. Select downloads by exact name or filename pattern, with options to choose by filename or modification time. Transfer results include file size and checksum information.
@@ -187,9 +187,9 @@ callbacks:
 action_manifest: ui/actions/actions.yaml
 python_requirements:
 - name: aiobotocore
-  version: "3.10.0+flowsteward.11"
+  version: "3.10.0+flowsteward.12"
   hashes:
-  - sha256:a9e142f6ffc8397c18ab229c0532f94a2fd415af4ee91efd7501f0699f787143
+  - sha256:1a8aee3409ff7a0946c9d60af3fe2f916e697c88132444474dc9db4be420fc7e
 - name: aiohappyeyeballs
   version: 2.7.1
   hashes:
@@ -217,28 +217,28 @@ python_requirements:
   - sha256:ca3a9bbafb9481e6366c4e02f4614dfc9e2fc8fd05182c8f1c18fa0b7b54794a
   - sha256:43958e9c22d2a89d100aa9c9554e78976cea1e80fe6f08a6d14553523242e6d0
 - name: botocore
-  version: "1.44.17+flowsteward.1"
+  version: "1.44.18+flowsteward.1"
   hashes:
-  - sha256:7d53f3b8208669cf025474cfc1d7228ddcedb5774c1e0149c117046fa4500c3a
+  - sha256:0884abb88e795d884727d0632794284d0fd10fc5c4831122e4353666cb715272
 - name: cffi
   version: 2.1.1
   hashes:
   - sha256:68e62fe11f30d5ca8289242866f0a5291402d8529ca2178ab8afc5c9694ae890
   - sha256:c1453022f490d2459a11819d83ad1d586e9ff65a12ac3e705ffebd46d3685dcf
 - name: cryptography
-  version: 51.0.0
+  version: 51.0.1
   hashes:
-  - sha256:d377381691102a232e35e8f9a2e43db430e059c62a4b39c747826e630ad694c4
-  - sha256:007677e0c867b98b5c94e1e907a8414deb35df684af772cffde4b02b78e898ee
+  - sha256:aed7bd2c5880af4e8dca50e56433c2f796a024fd6320f6eec904e228fccecae9
+  - sha256:51cc4746ce08b4c6eb6d923e2951e020f4caf4f42a9859a9e24a6fa9ca448536
 - name: frozenlist
   version: 1.8.0
   hashes:
   - sha256:494a5952b1c597ba44e0e78113a7266e656b9794eec897b19ead706bd7074383
   - sha256:96f423a119f4777a4a056b66ce11527366a8bb92f54e541ade21f2374433f6d4
 - name: idna
-  version: '3.20'
+  version: '3.21'
   hashes:
-  - sha256:ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c
+  - sha256:387ab0bbea1ee7a196ea5b24eb007bad0242cc3127fe96713939942bc9e720d7
 - name: invoke
   version: 3.0.3
   hashes:
