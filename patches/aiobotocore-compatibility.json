@@ -5,7 +5,7 @@
     "replacements": [
       [
         "__version__ = '3.10.0'",
-        "__version__ = '3.10.0+flowsteward.12'"
+        "__version__ = '3.10.0+flowsteward.13'"
       ]
     ]
   },
@@ -29,11 +29,11 @@
     "replacements": [
       [
         "Version: 3.10.0\n",
-        "Version: 3.10.0+flowsteward.12\n"
+        "Version: 3.10.0+flowsteward.13\n"
       ],
       [
         "Requires-Dist: botocore<1.43.118,>=1.43.115",
-        "Requires-Dist: botocore==1.44.18+flowsteward.1"
+        "Requires-Dist: botocore==1.44.19+flowsteward.1"
       ],
       [
         "Requires-Dist: python-dateutil<3.0.0,>=2.1",

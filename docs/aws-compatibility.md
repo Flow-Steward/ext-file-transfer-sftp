@@ -1,20 +1,20 @@
 # Maintained AWS compatibility graph
 
-File Transfer 0.3.17 ships `botocore 1.44.18+flowsteward.1`,
-`aiobotocore 3.10.0+flowsteward.12`, official `python-dateutil 4.0.0` and
+File Transfer 0.3.18 ships `botocore 1.44.19+flowsteward.1`,
+`aiobotocore 3.10.0+flowsteward.13`, official `python-dateutil 4.0.0` and
 `tzdata 2026.6`. The two local versions identify Flow Steward's maintained
 compatibility forks. They are not upstream releases or an upstream support claim.
 
-Official PyPI metadata, checked on 2026-12-04, has no resolver-compatible graph
+Official PyPI metadata, checked on 2026-12-05, has no resolver-compatible graph
 containing the three selected public versions: aiobotocore 3.10.0 requires botocore
-`>=1.43.115,<1.43.118` and python-dateutil `<3`; botocore 1.44.18 also requires
+`>=1.43.115,<1.43.118` and python-dateutil `<3`; botocore 1.44.19 also requires
 python-dateutil `<3`. Both maintained forks therefore pin the exact tested
 python-dateutil version, and aiobotocore pins the exact maintained botocore wheel.
 Unmodified official wheels cannot install this graph.
 
 The botocore fork changes its distribution/runtime version and its dateutil pin.
 Its runtime implementation and service models are otherwise the official
-1.44.18 files. The aiobotocore fork changes its distribution/runtime version,
+1.44.19 files. The aiobotocore fork changes its distribution/runtime version,
 its two peer pins, adds the upstream HTTP 429 retry checker to its copied
 asynchronous retry-condition list, and copies a caller's presigned POST conditions before adding
 bucket/key conditions. That last change ports the actual botocore 1.43.127
@@ -103,6 +103,12 @@ models and the Python version string. The S3 model and endpoint data match
 1.44.17. The aiobotocore .12 build updates the exact botocore pin and retains
 the HTTP 429, presigned POST, and GetPart signing patches.
 
+Botocore 1.44.19 fixes byte counts in synchronous buffered reads and
+checksums, and corrects a monitoring log message. File Transfer streams S3
+responses through aiobotocore’s async `read()` method. The S3 model and endpoint
+rules match 1.44.18. The aiobotocore .13 build updates the exact botocore pin
+and retains the HTTP 429, presigned POST, and GetPart signing patches.
+
 Existing transport tests exercise real S3 client creation, the S3 service model,
 XML parsing, request signing, TLS transport, pinned endpoints, conditional writes,
 multipart uploads, streaming reads, limits, cancellation, deadlines and explicit
@@ -151,7 +157,7 @@ or removal of these forks once upstream supports the required graph.
 
 Primary sources checked for this update:
 
-- [Botocore 1.44.18 official PyPI metadata](https://pypi.org/pypi/botocore/1.44.18/json)
+- [Botocore 1.44.19 official PyPI metadata](https://pypi.org/pypi/botocore/1.44.19/json)
 - [Aiobotocore 3.10.0 official PyPI metadata](https://pypi.org/pypi/aiobotocore/3.10.0/json)
-- [Botocore retry implementation at 1.44.18](https://github.com/boto/botocore/blob/1.44.18/botocore/retries/standard.py)
+- [Botocore retry implementation at 1.44.19](https://github.com/boto/botocore/blob/1.44.19/botocore/retries/standard.py)
 - [Aiobotocore retry implementation at 3.10.0](https://github.com/aio-libs/aiobotocore/blob/3.10.0/aiobotocore/retries/standard.py)
