@@ -5,10 +5,10 @@ Flow Steward compatibility forks below. Their exact upstream hashes, patches and
 wheel hashes are recorded in dependency-sources.json. See docs/aws-compatibility.md.
 Each package's own license files are in licenses/<name>-<version>/.
 
-aiobotocore 3.10.0+flowsteward.14 (based on official 3.10.0)
+aiobotocore 3.10.0+flowsteward.15 (based on official 3.10.0)
   License: Apache-2.0
   Source: https://github.com/aio-libs/aiobotocore
-  Files: aiobotocore-3.10.0+flowsteward.14/LICENSE
+  Files: aiobotocore-3.10.0+flowsteward.15/LICENSE
 
 aiohappyeyeballs 2.7.1
   License: PSF-2.0
@@ -38,10 +38,10 @@ bcrypt 5.1.0
   Source: https://github.com/pyca/bcrypt/
   Files: bcrypt-5.1.0/LICENSE
 
-botocore 1.45.0+flowsteward.1 (based on official 1.45.0)
+botocore 1.45.1+flowsteward.1 (based on official 1.45.1)
   License: Apache-2.0
   Source: https://github.com/boto/botocore
-  Files: botocore-1.45.0+flowsteward.1/LICENSE.txt, botocore-1.45.0+flowsteward.1/NOTICE
+  Files: botocore-1.45.1+flowsteward.1/LICENSE.txt, botocore-1.45.1+flowsteward.1/NOTICE
 
 cffi 2.1.1
   License: MIT-0
@@ -73,10 +73,10 @@ jmespath 1.1.0
   Source: https://github.com/jmespath/jmespath.py
   Files: jmespath-1.1.0/LICENSE
 
-multidict 7.2.1
+multidict 7.3.0
   License: Apache License 2.0
   Source: https://github.com/aio-libs/multidict
-  Files: multidict-7.2.1/LICENSE
+  Files: multidict-7.3.0/LICENSE
 
 paramiko 5.1.0
   License: LGPL-2.1
@@ -113,9 +113,9 @@ typing_extensions 4.16.0
   Source: https://github.com/python/typing_extensions
   Files: typing_extensions-4.16.0/LICENSE
 
-urllib3 2.8.0
+urllib3 2.8.1
   License: MIT
-  Files: urllib3-2.8.0/LICENSE.txt
+  Files: urllib3-2.8.1/LICENSE.txt
 
 wrapt 2.5.2
   License: BSD-2-Clause
