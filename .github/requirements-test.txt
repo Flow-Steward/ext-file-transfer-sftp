@@ -1,20 +1,20 @@
 # Installed by CI for the tests; the runtime installs python_requirements itself.
 # Same pins as extension.yaml python_requirements.
-aiobotocore==3.10.0+flowsteward.14
+aiobotocore==3.10.0+flowsteward.15
 aiohappyeyeballs==2.7.1
 aiohttp==3.14.5
 aioitertools==0.13.0
 aiosignal==1.4.0
 attrs==26.1.0
 bcrypt==5.1.0
-botocore==1.45.0+flowsteward.1
+botocore==1.45.1+flowsteward.1
 cffi==2.1.1
 cryptography==51.0.1
 frozenlist==1.8.0
 idna==3.22
 invoke==3.0.3
 jmespath==1.1.0
-multidict==7.2.1
+multidict==7.3.0
 paramiko==5.1.0
 propcache==0.5.4
 pycparser==3.12
@@ -22,6 +22,6 @@ pynacl==1.6.2
 python-dateutil==4.0.0
 tzdata==2026.6
 typing-extensions==4.16.0
-urllib3==2.8.0
+urllib3==2.8.1
 wrapt==2.5.2
 yarl==1.25.1
