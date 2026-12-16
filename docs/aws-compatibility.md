@@ -5,7 +5,7 @@ File Transfer 0.3.20 ships `botocore 1.45.1+flowsteward.1`,
 `tzdata 2026.6`. The two local versions identify Flow Steward's maintained
 compatibility forks. They are not upstream releases or an upstream support claim.
 
-Official PyPI metadata, checked on 2026-12-15, lists botocore
+Official PyPI metadata, checked on 2026-12-16, lists botocore
 `>=1.43.115,<1.43.118` and python-dateutil `<3` for aiobotocore 3.10.0.
 Botocore 1.45.1 accepts python-dateutil 4.0.0. The maintained wheels pin
 the exact tested dateutil version, and aiobotocore pins the exact maintained
@@ -108,12 +108,15 @@ responses through aiobotocore’s async `read()` method. The S3 model and endpoi
 rules match 1.44.18. The aiobotocore .13 build updates the exact botocore pin
 and retains the HTTP 429, presigned POST, and GetPart signing patches.
 
-Botocore 1.45.1 updates request signing, credential refresh, retry handling,
+Botocore 1.45.0 updated request signing, credential refresh, retry handling,
 and request validation. The inherited signing and paginator code includes
 the upstream changes. File Transfer uses explicit credentials and endpoints,
 sends upload parts as bytes, and limits the SDK to one attempt. The updated
 S3 model changes GetPart documentation, and the endpoint data adds sa-west-1.
-The aiobotocore .14 build preserves the async retry and presigning patches.
+The aiobotocore .14 build preserved the async retry and presigning patches.
+
+The 1.45.1 compatibility wheel updates the upstream botocore source. The
+aiobotocore .15 wheel pins that build and retains the existing patches.
 
 Existing transport tests exercise real S3 client creation, the S3 service model,
 XML parsing, request signing, TLS transport, pinned endpoints, conditional writes,
