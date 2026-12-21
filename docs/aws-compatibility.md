@@ -1,19 +1,19 @@
 # Maintained AWS compatibility graph
 
-File Transfer 0.3.20 ships `botocore 1.45.1+flowsteward.1`,
-`aiobotocore 3.10.0+flowsteward.15`, official `python-dateutil 4.0.0` and
+File Transfer 0.3.21 ships `botocore 1.45.5+flowsteward.1`,
+`aiobotocore 3.10.0+flowsteward.16`, official `python-dateutil 4.0.0` and
 `tzdata 2026.6`. The two local versions identify Flow Steward's maintained
 compatibility forks. They are not upstream releases or an upstream support claim.
 
-Official PyPI metadata, checked on 2026-12-16, lists botocore
+Official PyPI metadata, checked on 2026-12-21, lists botocore
 `>=1.43.115,<1.43.118` and python-dateutil `<3` for aiobotocore 3.10.0.
-Botocore 1.45.1 accepts python-dateutil 4.0.0. The maintained wheels pin
+Botocore 1.45.5 accepts python-dateutil 4.0.0. The maintained wheels pin
 the exact tested dateutil version, and aiobotocore pins the exact maintained
 botocore wheel.
 
 The botocore fork changes its distribution/runtime version and its dateutil pin.
 Its runtime implementation and service models are otherwise the official
-1.45.1 files. The aiobotocore fork changes its distribution/runtime version,
+1.45.5 files. The aiobotocore fork changes its distribution/runtime version,
 its two peer pins, adds the upstream HTTP 429 retry checker to its copied
 asynchronous retry-condition list, and copies a caller's presigned POST conditions before adding
 bucket/key conditions. That last change ports the actual botocore 1.43.127
@@ -115,8 +115,11 @@ sends upload parts as bytes, and limits the SDK to one attempt. The updated
 S3 model changes GetPart documentation, and the endpoint data adds sa-west-1.
 The aiobotocore .14 build preserved the async retry and presigning patches.
 
-The 1.45.1 compatibility wheel updates the upstream botocore source. The
-aiobotocore .15 wheel pins that build and retains the existing patches.
+The 1.45.1 compatibility wheel updated the upstream botocore source. The
+aiobotocore .15 wheel pinned that build and retained the existing patches.
+
+The 1.45.5 compatibility wheel and aiobotocore .16 refresh the upstream
+Botocore baseline and preserve the existing compatibility patches.
 
 Existing transport tests exercise real S3 client creation, the S3 service model,
 XML parsing, request signing, TLS transport, pinned endpoints, conditional writes,
@@ -166,7 +169,7 @@ or removal of these forks once upstream supports the required graph.
 
 Primary sources checked for this update:
 
-- [Botocore 1.45.1 official PyPI metadata](https://pypi.org/pypi/botocore/1.45.1/json)
+- [Botocore 1.45.5 official PyPI metadata](https://pypi.org/pypi/botocore/1.45.5/json)
 - [Aiobotocore 3.10.0 official PyPI metadata](https://pypi.org/pypi/aiobotocore/3.10.0/json)
-- [Botocore retry implementation at 1.45.1](https://github.com/boto/botocore/blob/1.45.1/botocore/retries/standard.py)
+- [Botocore retry implementation at 1.45.5](https://github.com/boto/botocore/blob/1.45.5/botocore/retries/standard.py)
 - [Aiobotocore retry implementation at 3.10.0](https://github.com/aio-libs/aiobotocore/blob/3.10.0/aiobotocore/retries/standard.py)
