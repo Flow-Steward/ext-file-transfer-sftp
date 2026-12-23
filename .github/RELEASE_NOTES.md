@@ -1,5 +1,5 @@
-# File Transfer 0.3.21
+# File Transfer 0.3.22
 
-- Update the bundled wheels for `botocore` 1.45.5+flowsteward.1, `aiobotocore` 3.10.0+flowsteward.16. Keep the existing AWS compatibility patches and dateutil pin.
+- Update the bundled wheels to botocore 1.45.6+flowsteward.1 and aiobotocore 3.10.0+flowsteward.17. Retain the existing compatibility patches and dateutil pin.
 
-[Changes from 0.3.20](https://github.com/Flow-Steward/ext-file-transfer-sftp/compare/v0.3.20...v0.3.21)
+[Changes from 0.3.21](https://github.com/Flow-Steward/ext-file-transfer-sftp/compare/v0.3.21...v0.3.22)
