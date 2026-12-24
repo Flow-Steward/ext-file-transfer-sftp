@@ -1,11 +1,11 @@
 # Maintained AWS compatibility graph
 
-File Transfer 0.3.22 ships `botocore 1.45.6+flowsteward.1`,
-`aiobotocore 3.10.0+flowsteward.17`, official `python-dateutil 4.0.0` and
+File Transfer 0.3.23 ships `botocore 1.45.7+flowsteward.1`,
+`aiobotocore 3.10.0+flowsteward.18`, official `python-dateutil 4.0.0` and
 `tzdata 2026.6`. The two local versions identify Flow Steward's maintained
 compatibility forks. They are not upstream releases or an upstream support claim.
 
-Official PyPI metadata, checked on 2026-12-22, lists botocore
+Official PyPI metadata, checked on 2026-12-24, lists botocore
 `>=1.43.115,<1.43.118` and python-dateutil `<3` for aiobotocore 3.10.0.
 Botocore 1.45.5 accepts python-dateutil 4.0.0. The maintained wheels pin
 the exact tested dateutil version, and aiobotocore pins the exact maintained
@@ -119,7 +119,7 @@ The 1.45.1 compatibility wheel updated the upstream botocore source. The
 aiobotocore .15 wheel pinned that build and retained the existing patches.
 
 The 1.45.5 compatibility wheel and aiobotocore .16 refresh the upstream
-Botocore baseline and preserve the existing compatibility patches. The 1.45.6 compatibility wheel updates its official base, and the aiobotocore .17 wheel pins that exact build.
+Botocore baseline and preserve the existing compatibility patches. The 1.45.7 compatibility wheel updates its official base, and the aiobotocore .17 wheel pins that exact build. The 1.45.6 compatibility wheel updates its official base, and the aiobotocore .17 wheel pins that exact build.
 
 Existing transport tests exercise real S3 client creation, the S3 service model,
 XML parsing, request signing, TLS transport, pinned endpoints, conditional writes,
@@ -169,7 +169,7 @@ or removal of these forks once upstream supports the required graph.
 
 Primary sources checked for this update:
 
-- [Botocore 1.45.6 official PyPI metadata](https://pypi.org/pypi/botocore/1.45.6/json)
+- [Botocore 1.45.7 official PyPI metadata](https://pypi.org/pypi/botocore/1.45.7/json)
 - [Aiobotocore 3.10.0 official PyPI metadata](https://pypi.org/pypi/aiobotocore/3.10.0/json)
 - [Botocore retry implementation at 1.45.5](https://github.com/boto/botocore/blob/1.45.5/botocore/retries/standard.py)
 - [Aiobotocore retry implementation at 3.10.0](https://github.com/aio-libs/aiobotocore/blob/3.10.0/aiobotocore/retries/standard.py)

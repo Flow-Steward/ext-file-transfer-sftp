@@ -5,4 +5,4 @@
 ./dev-wheels/packaging-26.4-py3-none-any.whl
 ./dev-wheels/pluggy-1.7.0-py3-none-any.whl
 PyYAML==6.0.5
-./dev-wheels/pygments-2.21.0-py3-none-any.whl
+./dev-wheels/pygments-2.21.1-py3-none-any.whl
