@@ -4,7 +4,7 @@ lifecycle:
   data_migrations: []
 extension_id: flowsteward.file-transfer
 kind: tool_provider
-version: 0.3.22
+version: 0.3.23
 display_name: File Transfer
 description: |-
   File Transfer connects Flow Steward workflows to FTP, explicit FTPS, SFTP, S3-compatible object storage and Dropbox. List files in a directory, download a selected file for the next workflow step, or upload a file produced earlier in the run. Select downloads by exact name or filename pattern, with options to choose by filename or modification time. Transfer results include file size and checksum information.
@@ -187,9 +187,9 @@ callbacks:
 action_manifest: ui/actions/actions.yaml
 python_requirements:
 - name: aiobotocore
-  version: "3.10.0+flowsteward.17"
+  version: "3.10.0+flowsteward.18"
   hashes:
-  - sha256:19a23b9cfb34e0566d0458dfc16819e5bb6730f44cdff4132985820ed9079505
+  - sha256:13eb902edf34729b147718a2dac0a8ca534185b71c6b1f54f09ff6932b15f389
 - name: aiohappyeyeballs
   version: 2.7.1
   hashes:
@@ -217,9 +217,9 @@ python_requirements:
   - sha256:ca3a9bbafb9481e6366c4e02f4614dfc9e2fc8fd05182c8f1c18fa0b7b54794a
   - sha256:43958e9c22d2a89d100aa9c9554e78976cea1e80fe6f08a6d14553523242e6d0
 - name: botocore
-  version: "1.45.6+flowsteward.1"
+  version: "1.45.7+flowsteward.1"
   hashes:
-  - sha256:d4799ae53f8f83f38de0fc38d3cd8b0e5fe0e98d02bc318159b80192cd2d356a
+  - sha256:a16cf72848c5e57fcb097a0c379db71fa5c258adcc8d3a77dd2e97118b67a091
 - name: cffi
   version: 2.1.1
   hashes:
