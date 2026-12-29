@@ -1,57 +1,29 @@
 [
   {
     "path": "aiobotocore/__init__.py",
-    "sha256": "b5dccc40638a7176f914f54a0d377248a84e0d6990935463f3544d7ca2b47aa1",
+    "sha256": "579492b4511b6f484bde0b22060410cc0bb2b0bbf90f011a2e0fd56654ce49b4",
     "replacements": [
       [
-        "__version__ = '3.10.0'",
-        "__version__ = '3.10.0+flowsteward.18'"
+        "__version__ = '3.11.0'",
+        "__version__ = '3.11.0+flowsteward.1'"
       ]
     ]
   },
   {
-    "path": "aiobotocore/signers.py",
-    "sha256": "40b3e95c9293875337ca21d73256fc0c5d7d76fe20aa2737b544c245103a7022",
+    "path": "aiobotocore-3.11.0.dist-info/METADATA",
+    "sha256": "8b3c2b13645a2d3f0dd6d35d901bb6df8849d8171930346826347d7978a19b62",
     "replacements": [
       [
-        "            context=context,\n        )\n\n        if response is not None:\n",
-        "            context=context,\n            operation_name=operation_name,\n        )\n\n        if response is not None:\n"
-      ],
-      [
-        "    if conditions is None:\n        conditions = []\n\n    context = {",
-        "    if conditions is None:\n        conditions = []\n    else:\n        conditions = conditions.copy()\n\n    context = {"
-      ]
-    ]
-  },
-  {
-    "path": "aiobotocore-3.10.0.dist-info/METADATA",
-    "sha256": "fd63fdf03b36c0fa367871741414e85e7cb5aee67c1aba27841b529a0c8653c1",
-    "replacements": [
-      [
-        "Version: 3.10.0\n",
-        "Version: 3.10.0+flowsteward.18\n"
-      ],
-      [
-        "Requires-Dist: botocore<1.43.118,>=1.43.115",
-        "Requires-Dist: botocore==1.45.7+flowsteward.1"
+        "Version: 3.11.0\n",
+        "Version: 3.11.0+flowsteward.1\n"
       ],
       [
         "Requires-Dist: python-dateutil<3.0.0,>=2.1",
         "Requires-Dist: python-dateutil==4.0.0"
-      ]
-    ]
-  },
-  {
-    "path": "aiobotocore/retries/standard.py",
-    "sha256": "2e608f915cc743ae7c2482bd10bad1f9540e945e261f2993c87f9ffc6b3267dc",
-    "replacements": [
-      [
-        "    ThrottlingErrorDetector,\n",
-        "    ThrottlingErrorDetector,\n    ThrottlingStatusCodeChecker,\n"
       ],
       [
-        "                ThrottledRetryableChecker(),\n",
-        "                ThrottledRetryableChecker(),\n                ThrottlingStatusCodeChecker(),\n"
+        "Requires-Dist: botocore<1.44.24,>=1.44.21",
+        "Requires-Dist: botocore==1.45.9+flowsteward.1"
       ]
     ]
   }

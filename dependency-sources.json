@@ -3,29 +3,29 @@
   "dependencies": [
     {
       "name": "aiobotocore",
-      "version": "3.10.0+flowsteward.18",
+      "version": "3.11.0+flowsteward.1",
       "upstream_name": "aiobotocore",
-      "upstream_version": "3.10.0",
-      "upstream_url": "https://files.pythonhosted.org/packages/7f/bc/3bb8965204ba51bbf4d021bc89d1357cd2179a17ef71b5fc429e21b511a2/aiobotocore-3.10.0-py3-none-any.whl",
-      "upstream_sha256": "de0ccbcb82b6b0009f1b6667f48442e9d0432f9b8bfe6172fa51777cbea89d03",
+      "upstream_version": "3.11.0",
+      "upstream_url": "https://files.pythonhosted.org/packages/12/96/1b15f1de3d64ecd36fd2aa4afe5c7f416cd42d95ed5442b5a85d0206ab13/aiobotocore-3.11.0-py3-none-any.whl",
+      "upstream_sha256": "1929dec28c0fa66df94bc153c04b342ba85dee606cf7dc614360ff30de0e9631",
       "source_repository": "https://github.com/aio-libs/aiobotocore",
       "patches": "patches/aiobotocore-compatibility.json",
-      "patch_sha256": "431bebe194d2b45e62505ea30f5bc78fa9e68d2ef2255e0b46b43ff856fcfe32",
-      "wheel_filename": "aiobotocore-3.10.0+flowsteward.18-py3-none-any.whl",
-      "wheel_sha256": "13eb902edf34729b147718a2dac0a8ca534185b71c6b1f54f09ff6932b15f389"
+      "patch_sha256": "40c9ac501401036f8e39e76a28982330e990ecc097217d830732ed0da248a2ce",
+      "wheel_filename": "aiobotocore-3.11.0+flowsteward.1-py3-none-any.whl",
+      "wheel_sha256": "0a92079594e15ff02e062dceb61b6a029f5df7cecd5e93fdda6748d461cc5d45"
     },
     {
       "name": "botocore",
-      "version": "1.45.7+flowsteward.1",
+      "version": "1.45.9+flowsteward.1",
       "upstream_name": "botocore",
-      "upstream_version": "1.45.7",
-      "upstream_url": "https://files.pythonhosted.org/packages/b2/0f/368162ef0a7d09b22901f0b3b2a4038bbf3cc1db3080c5319915be72bf38/botocore-1.45.7-py3-none-any.whl",
-      "upstream_sha256": "dd1e5b2b43fa5025d6e6ad326cec4abe18b5513e34716a41ae540597afaf6d75",
+      "upstream_version": "1.45.9",
+      "upstream_url": "https://files.pythonhosted.org/packages/88/d9/910d90b25bfa1aff6afe51ff1c8ab3e2b7c5d33f971fc571cececeb56312/botocore-1.45.9-py3-none-any.whl",
+      "upstream_sha256": "dba4c1df6fc3ee5e4f718332628146c87f1897877ddfcb733a9de0670ece6973",
       "source_repository": "https://github.com/boto/botocore",
       "patches": "patches/botocore-compatibility.json",
-      "patch_sha256": "31533c317ba5fcefee511fa6c34698699d0ce033ca39090dae3a891e83369dba",
-      "wheel_filename": "botocore-1.45.7+flowsteward.1-py3-none-any.whl",
-      "wheel_sha256": "a16cf72848c5e57fcb097a0c379db71fa5c258adcc8d3a77dd2e97118b67a091"
+      "patch_sha256": "1bb127c3ca6a976d52b641cf7e792ca8b1d9de12a051c288462c5ece2d718c21",
+      "wheel_filename": "botocore-1.45.9+flowsteward.1-py3-none-any.whl",
+      "wheel_sha256": "e8630c297b62a9e5d37886c0182cfb7afc80a00f81411d4edeebbd5108b93c40"
     }
   ]
 }
