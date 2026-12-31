@@ -1,4 +1,3 @@
-# File Transfer 0.3.25
+# File Transfer 0.3.26
 
-- Update Botocore to 1.45.10 and rebuild the Aiobotocore wheel with that exact requirement.
-- Update Invoke to 3.0.4.
+- Update Botocore to 1.45.11 and rebuild the Aiobotocore compatibility wheel with that exact requirement.
