@@ -1,21 +1,21 @@
 [
   {
     "path": "botocore/__init__.py",
-    "sha256": "73425e761d74bebc79706921fd22168c643b545a2fabe9ee014eddce446a6acd",
+    "sha256": "f33a814f4b673d90232b2cc77083f6aa39f7bcaaba35d9d004efdcd8ed35cce1",
     "replacements": [
       [
-        "__version__ = '1.45.9'",
-        "__version__ = '1.45.9+flowsteward.1'"
+        "__version__ = '1.45.10'",
+        "__version__ = '1.45.10+flowsteward.1'"
       ]
     ]
   },
   {
-    "path": "botocore-1.45.9.dist-info/METADATA",
-    "sha256": "1ad727dacfe3ad414dd44ea8cb94835e1a561183a6b82825f9e25dda8c3a2645",
+    "path": "botocore-1.45.10.dist-info/METADATA",
+    "sha256": "831e78287f50c980d7f5f29262ad11b6fe96f968a08eae63a18f0f41a0859af5",
     "replacements": [
       [
-        "Version: 1.45.9\n",
-        "Version: 1.45.9+flowsteward.1\n"
+        "Version: 1.45.10\n",
+        "Version: 1.45.10+flowsteward.1\n"
       ],
       [
         "Requires-Dist: python-dateutil (<5,>=2.1)",

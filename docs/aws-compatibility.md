@@ -1,9 +1,13 @@
 # Maintained AWS compatibility graph
 
-File Transfer 0.3.24 ships `botocore 1.45.9+flowsteward.1`,
-`aiobotocore 3.11.0+flowsteward.1`, official `python-dateutil 4.0.0` and
+File Transfer 0.3.25 ships `botocore 1.45.10+flowsteward.1`,
+`aiobotocore 3.11.0+flowsteward.2`, official `python-dateutil 4.0.0` and
 `tzdata 2026.6`. The two local versions identify Flow Steward's maintained
 compatibility forks. They are not upstream releases or an upstream support claim.
+
+The 0.3.25 release rebuilds Botocore from the official 1.45.10 wheel and updates
+the exact Botocore requirement in the Aiobotocore compatibility wheel. The
+Aiobotocore local revision increases because its dependency metadata changes.
 
 Official PyPI metadata, checked on 2026-12-29, lists botocore
 >=1.44.21,<1.44.24 and python-dateutil <3 for aiobotocore 3.11.0.
@@ -175,3 +179,4 @@ Primary sources checked for this update:
 - [Aiobotocore 3.11.0 official PyPI metadata](https://pypi.org/pypi/aiobotocore/3.11.0/json)
 - [Botocore retry implementation at 1.45.5](https://github.com/boto/botocore/blob/1.45.5/botocore/retries/standard.py)
 - [Aiobotocore retry implementation at 3.10.0](https://github.com/aio-libs/aiobotocore/blob/3.10.0/aiobotocore/retries/standard.py)
+- [Botocore 1.45.10 official PyPI metadata](https://pypi.org/pypi/botocore/1.45.10/json)
